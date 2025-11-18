@@ -1,0 +1,19 @@
+# depslib dependency file v1.0
+1763427735 source:c:\users\bola3\desktop\trabalho_unidade_ii\inventario.cpp
+	"Inventario.h"
+	<iostream>
+
+1763427735 c:\users\bola3\desktop\trabalho_unidade_ii\inventario.h
+	"Produto.h"
+	<vector>
+	<list>
+	<set>
+	<map>
+	<string>
+
+1763427736 c:\users\bola3\desktop\trabalho_unidade_ii\produto.h
+	<string>
+
+1763427736 source:c:\users\bola3\desktop\trabalho_unidade_ii\produto.cpp
+	"Produto.h"
+
